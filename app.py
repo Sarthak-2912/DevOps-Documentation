@@ -1,5 +1,9 @@
+def greet():
+    return "Welcome to the DevOps Documentation Project"
+
+
 def main():
-    print("DevOps Documentation Automation Project")
+    print(greet())
     print("Documentation is generated using Git history.")
 
 
