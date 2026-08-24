@@ -80,5 +80,5 @@ jobs:
             echo "No documentation changes detected."
           else
             git commit -m "Update project documentation"
-            git push
+            git push origin HEAD:main
           fi
